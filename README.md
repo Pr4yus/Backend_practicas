@@ -220,3 +220,6 @@ docker login
 - El servidor escucha en `0.0.0.0:3000` para ser accesible desde Docker
 - Se usa Node.js 18 Alpine para una imagen más liviana
 - Los datos son estáticos en memoria (se reinician al parar el contenedor)
+- Instalar node modulos de ser necesario
+  
+
